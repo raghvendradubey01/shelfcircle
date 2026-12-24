@@ -1,0 +1,1 @@
+import type { Metadata } from "next"; import "./globals.css"; export const metadata: Metadata = { title: "ShelfCircle — One Book. Many Readers.", description: "Borrow, exchange, rent, buy, sell, and donate pre-loved books across India." }; export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
